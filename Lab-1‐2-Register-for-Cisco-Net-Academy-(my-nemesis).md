@@ -1,1 +1,0 @@
-Welcome to the Register for Cisco Net Academy Page!
